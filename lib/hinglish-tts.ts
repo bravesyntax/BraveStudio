@@ -155,7 +155,7 @@ export const TOPIC_STARTER_IDEAS: TopicStarterIdea[] = [
     topic:
       '30-second product launch video for Indian creators showing how to turn raw ideas into Hinglish voiceover reels in 2 minutes.',
     resourceNotes:
-      'Free open-source creator tool on studio.bravesyntax.com — Hinglish script, voice preview, and synced reel export.',
+      'Free open-source creator tool — Hinglish script, voice preview, and synced reel export.',
     durationSeconds: 30,
     mode: 'single',
     styleId: 'high-energy',

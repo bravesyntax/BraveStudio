@@ -1,6 +1,6 @@
 {
   "name": "BraveStudio — Hinglish AI Video & Voice Studio",
-  "description": "Open-source Hinglish script-to-voiceover and script-synced video creation studio by BraveSyntax (studio.bravesyntax.com).",
+  "description": "Open-source Hinglish script-to-voiceover and script-synced video creation studio by BraveSyntax.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

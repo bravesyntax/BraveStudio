@@ -2,7 +2,7 @@
 
 Open-source **Hinglish AI Script, Voiceover & Synced Video Studio** — built for Indian creators, D2C founders, educators, and marketers.
 
-Live workspace: [studio.bravesyntax.com](https://studio.bravesyntax.com)
+Live workspace: [braves-studio.netlify.app](https://braves-studio.netlify.app)
 
 ## Features
 
@@ -35,7 +35,7 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Docker & Self-Hosting (`studio.bravesyntax.com`)
+## Docker & Self-Hosting
 
 ```bash
 docker build -t bravestudio .
@@ -47,10 +47,10 @@ docker run -d \
   bravestudio
 ```
 
-Point Nginx or Caddy reverse proxy at `http://127.0.0.1:3000` for `studio.bravesyntax.com`:
+Point Nginx or Caddy reverse proxy at `http://127.0.0.1:3000` for your own domain:
 
 ```caddyfile
-studio.bravesyntax.com {
+studio.example.com {
   reverse_proxy 127.0.0.1:3000
 }
 ```

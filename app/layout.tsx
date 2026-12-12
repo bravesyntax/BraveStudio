@@ -29,11 +29,11 @@ function resolveSiteUrl(): string {
     ? /^https?:\/\//i.test(raw)
       ? raw
       : `https://${raw}`
-    : 'https://studio.bravesyntax.com';
+    : 'https://braves-studio.netlify.app';
   try {
     return new URL(candidate).toString();
   } catch {
-    return 'https://studio.bravesyntax.com';
+    return 'https://braves-studio.netlify.app';
   }
 }
 

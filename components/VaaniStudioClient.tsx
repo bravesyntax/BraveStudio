@@ -1291,7 +1291,7 @@ export function VaaniStudioClient({
                   built for Indian creators, D2C brands, and educators.
                 </p>
                 <p className="mt-4 font-mono text-xs font-medium text-teal-700">
-                  studio.bravesyntax.com · MIT License
+                  Open source · MIT License
                 </p>
               </div>
 
@@ -1375,7 +1375,17 @@ export function VaaniStudioClient({
                   <li>Audio: 24 kHz 16-bit Mono WAV</li>
                   <li>Video: 9:16, 16:9 &amp; 1:1 .MP4 / .WEBM</li>
                   <li>Captions: Synced .SRT &amp; .VTT</li>
-                  <li>Production: studio.bravesyntax.com</li>
+                  <li>
+                    Source code:{' '}
+                    <a
+                      href="https://github.com/bravesyntax/BraveStudio"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-medium text-teal-700 underline underline-offset-2 hover:text-teal-900"
+                    >
+                      GitHub
+                    </a>
+                  </li>
                 </ul>
               </div>
             </div>
@@ -1389,7 +1399,7 @@ export function VaaniStudioClient({
       ) : (
         <footer className="mt-12 border-t border-slate-200 bg-white py-6">
           <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 text-xs text-slate-500 sm:px-6 lg:px-8">
-            <span>BraveStudio · Open-Source Hinglish Video Studio · studio.bravesyntax.com</span>
+            <span>BraveStudio · Open-Source Hinglish Video Studio</span>
             <span>MIT Open Source · 24 kHz WAV + .MP4/.WEBM Export</span>
           </div>
         </footer>

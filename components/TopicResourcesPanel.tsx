@@ -393,7 +393,7 @@ export function TopicResourcesPanel({
             maxLength={2000}
             value={resourceNotes}
             onChange={(e) => onChangeResourceNotes(e.target.value)}
-            placeholder="e.g. Price: ₹499, Product cost ₹180, Shipping ₹70, Ads ₹150, CTA: Download free chapter on studio.bravesyntax.com"
+            placeholder="e.g. Price: ₹499, Product cost ₹180, Shipping ₹70, Ads ₹150, CTA: Download free chapter"
             className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs leading-relaxed text-slate-900 placeholder:text-slate-400 focus:border-teal-600 focus:outline-none"
           />
         </div>

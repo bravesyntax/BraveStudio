@@ -199,7 +199,7 @@ const TECHNICAL_SPECS = [
   { label: 'Audio Output Format', value: '24,000 Hz · 16-bit Mono PCM WAV · Real peak waveform' },
   { label: 'Video Render Engine', value: 'Browser HTML5 Canvas 30 fps + WebCodecs .MP4 / .WEBM' },
   { label: 'Subtitle & BGM Track', value: '.SRT / .VTT export · Built-in & custom BGM with auto-ducking' },
-  { label: 'Open-Source Deployment', value: 'MIT License · localhost:3000 & studio.bravesyntax.com' },
+  { label: 'Open-Source Deployment', value: 'MIT License · Run it on your own computer or server' },
 ];
 
 const VOICE_WAVE_SIGNATURES: Record<string, number[]> = {
@@ -678,7 +678,7 @@ export function HomeOverview({ onLaunchStudio }: HomeOverviewProps) {
             className="mx-auto max-w-3xl text-center"
           >
             <p className="font-mono text-xs font-semibold tracking-wider text-teal-700 uppercase">
-              BraveStudio · Open-Source Hinglish Video Studio · studio.bravesyntax.com
+              BraveStudio · Open-Source Hinglish Video Studio
             </p>
             <h1 className="mt-3.5 font-display text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl lg:text-[3.5rem] text-balance leading-[1.06]">
               Prompt to Hinglish script, voiceover, and synced video.
@@ -722,7 +722,7 @@ export function HomeOverview({ onLaunchStudio }: HomeOverviewProps) {
                 <span className="h-2.5 w-2.5 rounded-full bg-slate-300" aria-hidden="true" />
                 <span className="h-2.5 w-2.5 rounded-full bg-teal-600" aria-hidden="true" />
                 <span className="ml-2 font-mono text-xs text-slate-600">
-                  studio.bravesyntax.com — Workspace Launcher
+                  BraveStudio — Workspace Launcher
                 </span>
               </div>
               <span className="font-mono text-[11px] font-semibold text-teal-700">
